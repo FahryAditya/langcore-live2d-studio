@@ -1,0 +1,921 @@
+{
+  "schema": 2,
+  "modelName": "crimson-admiral-native-rgba",
+  "version": "1.0.0",
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "headPivot": [
+    442.0,
+    325.0
+  ],
+  "neckPivot": [
+    442.0,
+    355.0
+  ],
+  "eyeLCenter": [
+    479.5,
+    233.5
+  ],
+  "eyeRCenter": [
+    388.5,
+    233.5
+  ],
+  "mouthCenter": [
+    442.5,
+    297.0
+  ],
+  "bust": {
+    "left": [
+      490,
+      515
+    ],
+    "right": [
+      396,
+      515
+    ],
+    "radius": [
+      52,
+      58
+    ],
+    "amount": 0.7
+  },
+  "hairHang": 0.9,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 1,
+      "pivot": [
+        432.0,
+        220.0
+      ],
+      "meshCols": 18,
+      "meshRows": 16,
+      "src": "./characters/crimson-admiral/parts/back_hair.png",
+      "bounds": {
+        "x": 98,
+        "y": 60,
+        "w": 686,
+        "h": 900
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cape_back",
+      "name": "Cape (Back)",
+      "nameZh": "披风后摆",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        443.0,
+        410.0
+      ],
+      "meshCols": 16,
+      "meshRows": 16,
+      "src": "./characters/crimson-admiral/parts/cape_back.png",
+      "bounds": {
+        "x": 93,
+        "y": 380,
+        "w": 722,
+        "h": 772
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        330.0,
+        420.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/crimson-admiral/parts/arm_R.png",
+      "bounds": {
+        "x": 21,
+        "y": 389,
+        "w": 365,
+        "h": 696
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm",
+      "nameZh": "左臂",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        555.0,
+        420.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/crimson-admiral/parts/arm_L.png",
+      "bounds": {
+        "x": 537,
+        "y": 398,
+        "w": 302,
+        "h": 713
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Uniform Body",
+      "nameZh": "制服主体",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        443.0,
+        560.0
+      ],
+      "meshCols": 16,
+      "meshRows": 24,
+      "src": "./characters/crimson-admiral/parts/body_inner.png",
+      "bounds": {
+        "x": 195,
+        "y": 283,
+        "w": 496,
+        "h": 869
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cape_front",
+      "name": "Cape (Front)",
+      "nameZh": "披风前襟",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        443.0,
+        430.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/crimson-admiral/parts/cape_front.png",
+      "bounds": {
+        "x": 156,
+        "y": 409,
+        "w": 658,
+        "h": 474
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "脸模",
+      "group": "head",
+      "zIndex": 11,
+      "pivot": [
+        432.0,
+        238.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/crimson-admiral/parts/face_base.png",
+      "bounds": {
+        "x": 337,
+        "y": 112,
+        "w": 184,
+        "h": 215
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "nameZh": "鼻尖",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        452.5,
+        293.0
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/crimson-admiral/parts/nose.png",
+      "bounds": {
+        "x": 449,
+        "y": 290,
+        "w": 7,
+        "h": 6
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera",
+      "nameZh": "左眼白",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        479.5,
+        233.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/crimson-admiral/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 457,
+        "y": 223,
+        "w": 45,
+        "h": 21
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Iris",
+      "nameZh": "左红瞳虹膜",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        479.5,
+        233.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/crimson-admiral/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 464,
+        "y": 222,
+        "w": 31,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lashes",
+      "nameZh": "左上睫毛",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        479.5,
+        224.0
+      ],
+      "meshCols": 12,
+      "meshRows": 4,
+      "src": "./characters/crimson-admiral/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 454,
+        "y": 213,
+        "w": 64,
+        "h": 32
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Eye",
+      "nameZh": "左闭眼",
+      "group": "face",
+      "zIndex": 32,
+      "pivot": [
+        479.5,
+        233.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/crimson-admiral/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 452,
+        "y": 221,
+        "w": 63,
+        "h": 20
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 34,
+      "pivot": [
+        479.0,
+        202.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/crimson-admiral/parts/brow_L.png",
+      "bounds": {
+        "x": 448,
+        "y": 196,
+        "w": 62,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Open Mouth",
+      "nameZh": "张口口腔",
+      "group": "face",
+      "zIndex": 35,
+      "pivot": [
+        442.5,
+        297.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/crimson-admiral/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 423,
+        "y": 282,
+        "w": 39,
+        "h": 30
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Smile",
+      "nameZh": "闭嘴微笑",
+      "group": "face",
+      "zIndex": 40,
+      "pivot": [
+        442.0,
+        296.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/crimson-admiral/parts/mouth_closed.png",
+      "bounds": {
+        "x": 431,
+        "y": 292,
+        "w": 22,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair",
+      "nameZh": "右侧鬓发",
+      "group": "hair",
+      "zIndex": 45,
+      "pivot": [
+        355.0,
+        200.0
+      ],
+      "meshCols": 12,
+      "meshRows": 16,
+      "src": "./characters/crimson-admiral/parts/hair_side_R.png",
+      "bounds": {
+        "x": 223,
+        "y": 101,
+        "w": 205,
+        "h": 419
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair",
+      "nameZh": "左侧鬓发",
+      "group": "hair",
+      "zIndex": 46,
+      "pivot": [
+        515.0,
+        200.0
+      ],
+      "meshCols": 12,
+      "meshRows": 16,
+      "src": "./characters/crimson-admiral/parts/hair_side_L.png",
+      "bounds": {
+        "x": 484,
+        "y": 165,
+        "w": 300,
+        "h": 507
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Front Bangs",
+      "nameZh": "前发刘海",
+      "group": "hair",
+      "zIndex": 47,
+      "pivot": [
+        441.0,
+        110.0
+      ],
+      "meshCols": 16,
+      "meshRows": 12,
+      "src": "./characters/crimson-admiral/parts/hair_bangs.png",
+      "bounds": {
+        "x": 300,
+        "y": 60,
+        "w": 282,
+        "h": 296
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_butterfly_R",
+      "name": "Butterfly Eye Mark",
+      "nameZh": "右眼蝶形印记",
+      "group": "accessory",
+      "zIndex": 48,
+      "pivot": [
+        388.5,
+        248.0
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/crimson-admiral/parts/eye_butterfly_R.png",
+      "bounds": {
+        "x": 352,
+        "y": 212,
+        "w": 73,
+        "h": 72
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hat",
+      "name": "Admiral Hat",
+      "nameZh": "军帽",
+      "group": "accessory",
+      "zIndex": 50,
+      "pivot": [
+        384.0,
+        170.0
+      ],
+      "meshCols": 12,
+      "meshRows": 8,
+      "src": "./characters/crimson-admiral/parts/hat.png",
+      "bounds": {
+        "x": 228,
+        "y": 0,
+        "w": 312,
+        "h": 230
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ],
+  "physics": {
+    "fps": 60,
+    "chains": [
+      {
+        "id": "hair_front",
+        "nodes": [
+          {
+            "length": 0.8,
+            "reaction": 0.85,
+            "damping": 7.0,
+            "stiffness": 46,
+            "scale": 1
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamAngleZ",
+            "weight": 0.48960000000000004
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.19040000000000004
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.48960000000000004
+          },
+          {
+            "signal": "breeze1",
+            "weight": 0.75
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -6.381120000000001
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -9.384
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -4.804608
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -5.865,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -10.948000000000002
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1.02,
+        "damping": 1.05,
+        "intensity": "none",
+        "tuning": "hair",
+        "outputs": [
+          {
+            "param": "ParamHairFront",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "hair_side",
+        "nodes": [
+          {
+            "length": 0.95,
+            "reaction": 1,
+            "damping": 5.8,
+            "stiffness": 42,
+            "scale": 0.85
+          },
+          {
+            "length": 1.25,
+            "reaction": 1.15,
+            "damping": 4.5,
+            "stiffness": 30,
+            "scale": 1.15
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamAngleZ",
+            "weight": 0.72
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.28
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.72
+          },
+          {
+            "signal": "breeze1",
+            "weight": 1
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -9.384
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -13.8
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -7.0656
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -8.625,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -16.1
+          }
+        ],
+        "springs": "user",
+        "stiffness": 0.96,
+        "damping": 1.08,
+        "intensity": "none",
+        "tuning": "hair",
+        "outputs": [
+          {
+            "param": "ParamHairSide1",
+            "node": 0
+          },
+          {
+            "param": "ParamHairSide2",
+            "node": 1
+          }
+        ]
+      },
+      {
+        "id": "hair_back",
+        "nodes": [
+          {
+            "length": 1.15,
+            "reaction": 0.92,
+            "damping": 5.2,
+            "stiffness": 35,
+            "scale": 0.85
+          },
+          {
+            "length": 1.45,
+            "reaction": 1.1,
+            "damping": 4.0,
+            "stiffness": 24,
+            "scale": 1.15
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamAngleZ",
+            "weight": 0.6624
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.25760000000000005
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.6624
+          },
+          {
+            "param": "ParamAngleX",
+            "weight": -0.25
+          },
+          {
+            "signal": "breeze2",
+            "weight": 1
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -8.633280000000001
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -12.696000000000002
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -6.500352
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -7.9350000000000005,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -14.812000000000001
+          }
+        ],
+        "springs": "user",
+        "stiffness": 0.92,
+        "damping": 1.1,
+        "intensity": "none",
+        "tuning": "hair",
+        "outputs": [
+          {
+            "param": "ParamHairBack1",
+            "node": 0
+          },
+          {
+            "param": "ParamHairBack2",
+            "node": 1
+          }
+        ]
+      },
+      {
+        "id": "eye_jelly_x",
+        "nodes": [
+          {
+            "length": 0.55,
+            "reaction": 1.35,
+            "damping": 4.2,
+            "stiffness": 95,
+            "scale": 1
+          }
+        ],
+        "angle": [],
+        "move": [
+          {
+            "param": "ParamEyeBallX",
+            "weight": -17.099999999999998
+          },
+          {
+            "param": "ParamAngleX",
+            "weight": -8.64
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -9.719999999999999
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -5,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -12
+          }
+        ],
+        "springs": "fixed",
+        "stiffness": 1,
+        "damping": 0.85,
+        "intensity": "jelly",
+        "outputs": [
+          {
+            "param": "ParamEyeJellyX",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "eye_jelly_y",
+        "nodes": [
+          {
+            "length": 0.55,
+            "reaction": 1.45,
+            "damping": 4,
+            "stiffness": 98,
+            "scale": 1
+          }
+        ],
+        "angle": [],
+        "move": [
+          {
+            "param": "ParamEyeBallY",
+            "weight": -17.099999999999998
+          },
+          {
+            "param": "ParamAngleY",
+            "weight": 9.719999999999999
+          },
+          {
+            "param": "ParamEyeLOpen",
+            "weight": 6.1875
+          },
+          {
+            "param": "ParamEyeROpen",
+            "weight": 6.1875
+          },
+          {
+            "param": "ParamBodyPosY",
+            "weight": 4.5,
+            "clamp": 8
+          },
+          {
+            "param": "ParamBodyPosZ",
+            "weight": 2.2,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeY",
+            "weight": 12
+          }
+        ],
+        "springs": "fixed",
+        "stiffness": 1,
+        "damping": 0.85,
+        "intensity": "jelly",
+        "outputs": [
+          {
+            "param": "ParamEyeJellyY",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "lash_wiggle",
+        "nodes": [
+          {
+            "length": 0.45,
+            "reaction": 1.5,
+            "damping": 5.8,
+            "stiffness": 120,
+            "scale": 1
+          }
+        ],
+        "angle": [],
+        "move": [
+          {
+            "param": "ParamEyeLOpen",
+            "weight": 7.199999999999999
+          },
+          {
+            "param": "ParamEyeROpen",
+            "weight": 7.199999999999999
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -8.639999999999999
+          }
+        ],
+        "springs": "fixed",
+        "stiffness": 1,
+        "damping": 1,
+        "intensity": "jelly",
+        "outputs": [
+          {
+            "param": "ParamLashWiggle",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "skirt",
+        "nodes": [
+          {
+            "length": 1.45,
+            "reaction": 0.95,
+            "damping": 5.0,
+            "stiffness": 36,
+            "scale": 1.05
+          },
+          {
+            "length": 1.85,
+            "reaction": 1.15,
+            "damping": 3.8,
+            "stiffness": 26,
+            "scale": 1.2
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.52
+          },
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -0.25
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.68
+          },
+          {
+            "signal": "breeze2",
+            "weight": 0.65
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -11.34
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -11.879999999999999
+          },
+          {
+            "param": "ParamAngleX",
+            "weight": -4.319999999999999
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -9.5,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -16
+          }
+        ],
+        "springs": "user",
+        "stiffness": 0.9,
+        "damping": 1.12,
+        "intensity": "cloth",
+        "outputs": [
+          {
+            "param": "ParamSkirtSway",
+            "node": 0
+          },
+          {
+            "param": "ParamSkirtSway2",
+            "node": 1
+          }
+        ]
+      }
+    ]
+  }
+}

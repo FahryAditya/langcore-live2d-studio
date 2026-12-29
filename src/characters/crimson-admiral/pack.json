@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "id": "crimson-admiral",
+  "creator": {
+    "name": "Local Import",
+    "url": "https://drive.google.com/file/d/1cimSLj0tsWibttks0xTqLvB4eSZ8hiSk/view"
+  },
+  "order": -1,
+  "accent": "#DC2626",
+  "assetBase": "./characters/crimson-admiral",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 5.5
+    },
+    "lashBend": true,
+    "smileBend": true,
+    "mouthLine": true,
+    "frontHairUnified": true,
+    "hairPhysics": {
+      "damping": 1.15,
+      "impulse": 0.82
+    },
+    "hairHang": 0.9
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "赤蝶提督",
+      "studioTitle": "赤蝶提督 Studio",
+      "tagline": "白红军装提督 · 20 件分层",
+      "featureHint": "军帽、披风与右眼赤蝶印记",
+      "keywords": "赤蝶 提督 军装 军帽 crimson admiral cape hat butterfly"
+    },
+    "zh-TW": {
+      "name": "赤蝶提督",
+      "studioTitle": "赤蝶提督 Studio",
+      "tagline": "白紅軍裝提督 · 20 件分層",
+      "featureHint": "軍帽、披風與右眼赤蝶印記",
+      "keywords": "赤蝶 提督 軍裝 軍帽 crimson admiral cape hat butterfly"
+    },
+    "en": {
+      "name": "Crimson Admiral",
+      "studioTitle": "Crimson Admiral Studio",
+      "tagline": "White & Crimson Admiral · 20 Layers",
+      "featureHint": "Admiral hat, cape & glowing butterfly eye mark",
+      "keywords": "crimson admiral uniform cape hat butterfly eye white hair"
+    },
+    "ja": {
+      "name": "紅蝶提督",
+      "studioTitle": "紅蝶提督 Studio",
+      "tagline": "白紅軍服提督 · 20パーツ",
+      "featureHint": "軍帽・マント・右目の赤い蝶印",
+      "keywords": "紅蝶 提督 軍服 マント 軍帽 crimson admiral"
+    },
+    "ko": {
+      "name": "진홍빛 나비 제독",
+      "studioTitle": "진홍빛 나비 제독 Studio",
+      "tagline": "화이트 & 크림슨 제독 · 20파츠",
+      "featureHint": "제독 모자·망토·오른쪽 눈 나비 문양",
+      "keywords": "제독 망토 모자 나비 crimson admiral"
+    }
+  },
+  "extraOutfitAccessoryIds": [
+    "hat",
+    "eye_butterfly_R"
+  ],
+  "expressions": [
+    {
+      "id": "admiral_command",
+      "name": "Admiral",
+      "nameZh": "提督",
+      "accent": "#DC2626",
+      "description": "Sharp, poised command gaze with hat and butterfly mark on",
+      "params": {
+        "ParamAngleX": 3,
+        "ParamAngleY": 2,
+        "ParamAngleZ": -3,
+        "ParamEyeLOpen": 0.95,
+        "ParamEyeROpen": 0.95,
+        "ParamBrowLY": -0.25,
+        "ParamBrowLAngle": -0.3,
+        "ParamMouthForm": 0.35,
+        "ParamMouthOpenY": 0.0
+      },
+      "partVisibility": {
+        "hat": true,
+        "eye_butterfly_R": true
+      },
+      "keywords": "admiral command confident serious sharp"
+    },
+    {
+      "id": "unmasked",
+      "name": "Unmasked",
+      "nameZh": "摘蝶印",
+      "accent": "#E11D48",
+      "description": "Hide the glowing crimson butterfly eye mark",
+      "params": {
+        "ParamEyeLOpen": 1.0,
+        "ParamEyeROpen": 1.0,
+        "ParamMouthForm": 0.25,
+        "ParamCheek": 0.2
+      },
+      "partVisibility": {
+        "eye_butterfly_R": false
+      },
+      "keywords": "unmask butterfly eye mark hide toggle remove"
+    },
+    {
+      "id": "hat_off",
+      "name": "Hat Off",
+      "nameZh": "摘军帽",
+      "accent": "#94A3B8",
+      "description": "Remove the admiral cap to show full silver-white hair",
+      "params": {
+        "ParamAngleZ": 4,
+        "ParamEyeLOpen": 1.0,
+        "ParamMouthForm": 0.5,
+        "ParamCheek": 0.25
+      },
+      "partVisibility": {
+        "hat": false
+      },
+      "keywords": "hat off cap remove hair toggle"
+    },
+    {
+      "id": "off_duty",
+      "name": "Off-Duty",
+      "nameZh": "休假",
+      "accent": "#F43F5E",
+      "description": "Relaxed smile with both hat and butterfly mark removed",
+      "params": {
+        "ParamAngleX": -4,
+        "ParamAngleZ": 6,
+        "ParamEyeLOpen": 0.9,
+        "ParamEyeLSmile": 0.65,
+        "ParamEyeRSmile": 0.65,
+        "ParamMouthForm": 0.85,
+        "ParamMouthOpenY": 0.15,
+        "ParamCheek": 0.45
+      },
+      "partVisibility": {
+        "hat": false,
+        "eye_butterfly_R": false
+      },
+      "keywords": "casual off duty relax smile hat off unmasked"
+    },
+    {
+      "id": "crimson_wink",
+      "name": "Butterfly Wink",
+      "nameZh": "蝶瞳眨眼",
+      "accent": "#EC4899",
+      "description": "Playful wink with a tilted head and soft blush",
+      "params": {
+        "ParamAngleX": 5,
+        "ParamAngleZ": -8,
+        "ParamEyeLOpen": 0.0,
+        "ParamEyeLSmile": 0.8,
+        "ParamBrowLY": 0.2,
+        "ParamMouthForm": 0.8,
+        "ParamMouthOpenY": 0.2,
+        "ParamCheek": 0.5
+      },
+      "partVisibility": {
+        "eye_butterfly_R": true
+      },
+      "keywords": "wink playful blush cute butterfly"
+    },
+    {
+      "id": "order_call",
+      "name": "Order!",
+      "nameZh": "下令",
+      "accent": "#B91C1C",
+      "description": "Wide commanding eyes and speaking mouth",
+      "params": {
+        "ParamAngleY": 4,
+        "ParamEyeLOpen": 1.15,
+        "ParamEyeROpen": 1.15,
+        "ParamBrowLY": 0.35,
+        "ParamBrowLAngle": -0.2,
+        "ParamMouthOpenY": 0.72,
+        "ParamMouthForm": 0.25
+      },
+      "partVisibility": {
+        "hat": true,
+        "eye_butterfly_R": true
+      },
+      "keywords": "order speak shout command open mouth lip sync"
+    }
+  ]
+}
