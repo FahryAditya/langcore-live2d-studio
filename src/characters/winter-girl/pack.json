@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "winter-girl",
+  "creator": {
+    "name": "Local Import",
+    "url": "https://drive.google.com/file/d/1nrf_LkXeoi7rts5hrC3byEcw48dfyk2_/view"
+  },
+  "order": -2,
+  "accent": "#C2410C",
+  "assetBase": "./characters/winter-girl",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.09,
+      "offsetY": 5.5
+    },
+    "lashBend": true,
+    "smileBend": true,
+    "mouthLine": true,
+    "frontHairUnified": true,
+    "hairPhysics": {
+      "damping": 1.15,
+      "impulse": 0.82
+    },
+    "hairHang": 0.9
+  },
+  "extraOutfitAccessoryIds": [
+    "beret",
+    "scarf"
+  ],
+  "expressions": [
+    {
+      "id": "winter_smile",
+      "name": "Cozy Smile",
+      "nameZh": "暖冬微笑",
+      "accent": "#C2410C",
+      "description": "Warm gentle winter smile with rosy cheeks",
+      "params": {
+        "ParamAngleZ": -4,
+        "ParamEyeLSmile": 0.45,
+        "ParamEyeRSmile": 0.45,
+        "ParamMouthForm": 0.85,
+        "ParamMouthOpenY": 0.12,
+        "ParamCheek": 0.45
+      },
+      "partVisibility": {
+        "beret": true,
+        "scarf": true
+      },
+      "keywords": "cozy smile warm winter happy blush"
+    },
+    {
+      "id": "cozy_wink",
+      "name": "Cozy Wink",
+      "nameZh": "俏皮眨眼",
+      "accent": "#E11D48",
+      "description": "Playful wink with tilted head and soft blush",
+      "params": {
+        "ParamAngleX": 5,
+        "ParamAngleZ": -8,
+        "ParamEyeLOpen": 0.0,
+        "ParamEyeLSmile": 0.85,
+        "ParamMouthForm": 0.82,
+        "ParamMouthOpenY": 0.18,
+        "ParamCheek": 0.55
+      },
+      "keywords": "wink playful cute blush"
+    },
+    {
+      "id": "beret_off",
+      "name": "Beret Off",
+      "nameZh": "摘贝雷帽",
+      "accent": "#64748B",
+      "description": "Remove the wool beret to show full silver hair",
+      "params": {
+        "ParamAngleZ": 4,
+        "ParamMouthForm": 0.55,
+        "ParamCheek": 0.25
+      },
+      "partVisibility": {
+        "beret": false
+      },
+      "keywords": "beret hat off remove toggle hair"
+    },
+    {
+      "id": "scarf_off",
+      "name": "Scarf Off",
+      "nameZh": "摘围巾",
+      "accent": "#DC2626",
+      "description": "Take off the red plaid scarf to show the knit cardigan",
+      "params": {
+        "ParamMouthForm": 0.45,
+        "ParamCheek": 0.2
+      },
+      "partVisibility": {
+        "scarf": false
+      },
+      "keywords": "scarf off remove toggle cardigan coat"
+    },
+    {
+      "id": "winter_casual",
+      "name": "Indoor",
+      "nameZh": "室内休闲",
+      "accent": "#F59E0B",
+      "description": "Relaxed indoor look with beret and scarf removed",
+      "params": {
+        "ParamAngleX": -4,
+        "ParamAngleZ": 6,
+        "ParamEyeLSmile": 0.65,
+        "ParamEyeRSmile": 0.65,
+        "ParamMouthForm": 0.9,
+        "ParamCheek": 0.5
+      },
+      "partVisibility": {
+        "beret": false,
+        "scarf": false
+      },
+      "keywords": "indoor casual relax beret off scarf off"
+    },
+    {
+      "id": "speak_cheer",
+      "name": "Cheer!",
+      "nameZh": "元气打招呼",
+      "accent": "#3B82F6",
+      "description": "Bright blue eyes wide open, happily greeting",
+      "params": {
+        "ParamAngleY": 4,
+        "ParamEyeLOpen": 1.15,
+        "ParamEyeROpen": 1.15,
+        "ParamEyeStarry": 0.65,
+        "ParamBrowLY": 0.35,
+        "ParamBrowRY": 0.35,
+        "ParamMouthOpenY": 0.72,
+        "ParamMouthForm": 0.65,
+        "ParamCheek": 0.45
+      },
+      "partVisibility": {
+        "beret": true,
+        "scarf": true
+      },
+      "keywords": "cheer happy greet speak open mouth starry"
+    }
+  ],
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "冬日少女",
+      "studioTitle": "冬日少女 Studio",
+      "tagline": "白发红围巾贝雷帽少女 · 24 件精分",
+      "featureHint": "贝雷帽与格纹围巾可一键摘戴 · 双眼完整分层",
+      "keywords": "冬日 少女 围巾 贝雷帽 白发 蓝眼 大衣 winter girl scarf beret"
+    },
+    "zh-TW": {
+      "name": "冬日少女",
+      "studioTitle": "冬日少女 Studio",
+      "tagline": "白髮紅圍巾貝雷帽少女 · 24 件精分",
+      "featureHint": "貝雷帽與格紋圍巾可一鍵摘戴 · 雙眼完整分層",
+      "keywords": "冬日 少女 圍巾 貝雷帽 白髮 藍眼 大衣 winter girl scarf beret"
+    },
+    "en": {
+      "name": "Winter Girl",
+      "studioTitle": "Winter Girl Studio",
+      "tagline": "Cozy Beret & Plaid Scarf · 24 Layers",
+      "featureHint": "Toggleable beret & plaid scarf with full dual-eye rig",
+      "keywords": "winter girl beret scarf coat silver hair blue eyes cozy"
+    },
+    "ja": {
+      "name": "冬の少女",
+      "studioTitle": "冬の少女 Studio",
+      "tagline": "ベレー帽＆チェックマフラー · 24パーツ",
+      "featureHint": "ベレー帽とマフラー着脱可・両目フルレイヤー",
+      "keywords": "冬 少女 ベレー帽 マフラー 銀髪 青目 winter girl"
+    },
+    "ko": {
+      "name": "겨울 소녀",
+      "studioTitle": "겨울 소녀 Studio",
+      "tagline": "베레모 & 체크 머플러 · 24파츠",
+      "featureHint": "베레모·머플러 토글 및 양쪽 눈 풀 레이어",
+      "keywords": "겨울 소녀 베레모 머플러 은발 파란 눈 winter girl"
+    }
+  }
+}

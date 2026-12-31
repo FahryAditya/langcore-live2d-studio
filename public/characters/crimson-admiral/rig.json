@@ -458,7 +458,9 @@
         "h": 72
       },
       "visible": true,
-      "opacity": 1
+      "opacity": 1,
+      "role": "maid_headdress",
+      "rideHead": true
     },
     {
       "id": "hat",
@@ -480,7 +482,9 @@
         "h": 230
       },
       "visible": true,
-      "opacity": 1
+      "opacity": 1,
+      "role": "maid_headdress",
+      "rideHead": true
     }
   ],
   "physics": {
